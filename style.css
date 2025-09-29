@@ -1,0 +1,9 @@
+body{ 
+  background-image: url(back); background-size:cover;
+  height: 300vh;
+}
+p{
+    margin: 0%;
+    padding: 0%;
+}
+
